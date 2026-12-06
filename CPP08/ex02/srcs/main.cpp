@@ -47,8 +47,8 @@ void	subject_main(void)
 
 	MutantStack<int>::iterator it = mstack.begin();
 	MutantStack<int>::iterator ite = mstack.end();
-	MutantStack<int>::const_iterator c_it = mstack.begin();
-	MutantStack<int>::const_iterator c_ite = mstack.end();
+	// MutantStack<int>::const_iterator c_it = mstack.begin();
+	// MutantStack<int>::const_iterator c_ite = mstack.end();
 	++it;
 	--it;
 	while (it != ite)
@@ -80,8 +80,8 @@ void	list_compare_test(void)
 
 	std::list<int>::iterator it = list.begin();
 	std::list<int>::iterator ite = list.end();
-	std::list<int>::const_iterator c_it = list.begin();
-	std::list<int>::const_iterator c_ite = list.end();
+	// std::list<int>::const_iterator c_it = list.begin();
+	// std::list<int>::const_iterator c_ite = list.end();
 	++it;
 	--it;
 	while (it != ite)
