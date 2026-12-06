@@ -21,8 +21,6 @@
 #define COLOR_WHITE		"\x1b[97;1m"
 #define COLOR_RESET		"\x1b[0m"
 
-#include <iostream>
-
 class Harl
 {
 	public:
@@ -34,7 +32,6 @@ class Harl
 		void	_info(void) const;
 		void	_warning(void) const;
 		void	_error(void) const;
-		void	(Harl::*_arrayPtr[4])(void);
 };
 
 #endif
