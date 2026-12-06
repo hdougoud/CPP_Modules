@@ -27,7 +27,7 @@ int main(void)
 	is_inside(a, b, c, Point(10, 5));
 	is_inside(a, b, c, Point(5, 5.1f));
 	is_inside(a, b, c, Point(5, 10.1f));
-	Fixed test = Point::get_addtition(a, b);
+	Fixed test = Point::get_addtition(a);
 	return (0);
 }
 

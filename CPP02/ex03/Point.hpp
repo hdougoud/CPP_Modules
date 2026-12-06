@@ -26,7 +26,7 @@ class Point
 		bool	operator==(const Point &other) const;
 		Fixed	getX(void) const;
 		Fixed	getY(void) const;
-		static	Fixed get_addtition(Point &a, Point &b);
+		static	Fixed get_addtition(Point &a);
 	private:
 		Fixed	_x;
 		Fixed	_y;

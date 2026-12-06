@@ -75,28 +75,28 @@ bool	Fixed::operator!=(const Fixed &other) const
 	return (false);
 }
 
-Fixed	Fixed::operator+(const Fixed &other)
+Fixed	Fixed::operator+(const Fixed &other) const
 {
 	Fixed	result;
 	result._raw = (this->_raw + other._raw);
 	return (result);
 }
 
-Fixed	Fixed::operator-(const Fixed &other)
+Fixed	Fixed::operator-(const Fixed &other) const
 {
 	Fixed	result;
 	result._raw = (this->_raw - other._raw);
 	return (result);
 }
 
-Fixed	Fixed::operator*(const Fixed &other)
+Fixed	Fixed::operator*(const Fixed &other) const
 {
 	Fixed	result;
 	result._raw = (this->_raw * other._raw) / (1 << this->_fractBits);
 	return (result);
 }
 
-Fixed	Fixed::operator/(const Fixed &other)
+Fixed	Fixed::operator/(const Fixed &other) const
 {
 	Fixed	result;
 	result._raw = (this->_raw * (1 << this->_fractBits));

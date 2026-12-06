@@ -60,7 +60,7 @@ Fixed	Point::getY(void) const
 	return (this->_y);
 }
 
-Fixed	Point::get_addtition(Point &a, Point &b)
+Fixed	Point::get_addtition(Point &a)
 {
 	return (a._x * a._y);
 }
