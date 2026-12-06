@@ -34,6 +34,44 @@
 *.exe
 *.out
 *.app
+# CPP00
+megaphone
+PhoneBook
+transactions
+# CPP01
+brainz
+horde
+Ref_and_PTR
+Weapon
+sed
+Harl
+harlFilter
+# CPP02
+Fixed
+BSP
+# CPP03
+ClapTrap
+ScavTrap
+FragTrap
+DiamondTrap
+# CPP04
+Animal
+Materia
+# CPP05
+Bureaucrat
+# CPP06
+Converter
+Serializer
+Base
+# CPP07
+Template
+Iter
+Array
+# CPP08
+easy_find
+span
+mutated
+# CPP09
 btc
 RPN
 PmergeMe
@@ -56,6 +94,7 @@ PmergeMe
 ### macOS ###
 # General
 .DS_Store
+*.dSYM
 .AppleDouble
 .LSOverride
 
