@@ -66,7 +66,7 @@ std::string	Brain::getIdea(int idx) const
 	if (idx < 0 || idx > 99)
 	{
 		std::cout << RED << "idx out of range" << RESET << std::endl;
-		return (0);
+		return ("\0");
 	}
 	return (this->_ideas[idx]);
 }

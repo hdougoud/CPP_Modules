@@ -71,12 +71,12 @@ std::string	Dog::getAnIdea(int idx) const
 	if (idx < 0 || idx > 99)
 	{
 		std::cout << RED << "idx out of range" << RESET << std::endl;
-		return (0);
+		return ("\0");
 	}
 	if (!this->_brain)
 	{
 		std::cout << RED << "This " << this->_type << " has no brain" << RESET << std::endl;
-		return (0);
+		return ("\0");
 	}
 	return (this->_brain->getIdea(idx));
 }
